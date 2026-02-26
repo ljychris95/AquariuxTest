@@ -35,7 +35,6 @@ public class TradeServiceImpl implements TradeServiceInterface {
         // TODO: Implement the core trading engine
         // What should happen when a user executes a trade?
     	
-        
     	try {
     		
     		//BigDecimal bestPrice = priceService.getLatestBestPrices();
